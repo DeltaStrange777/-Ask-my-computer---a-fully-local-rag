@@ -1,0 +1,6 @@
+[
+  {"type": "answerable", "question": "What is Egypt's fiscal year-end date for national accounts data reporting?", "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx", "expected_answer": "June 30 (for 1980 onwards; 1973-79 refers to calendar year data)."},
+  {"type": "answerable", "question": "What fiscal year-end date is used for national accounts data reporting in years 1980 and after for Egypt?", "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx", "expected_answer": "June 30."},
+  {"type": "answerable", "question": "What was Kuwait's annual population growth rate in 2015?", "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx", "expected_answer": "About 4.50% (4.4991%)."},
+  {"type": "answerable", "question": "Which grew faster in 2015, Kuwait's population or Saudi Arabia's?", "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx", "expected_answer": "Saudi Arabia (about 5.19% versus Kuwait's 4.50%)."}
+]

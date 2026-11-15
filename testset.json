@@ -1,0 +1,95 @@
+[
+  {
+    "type": "answerable",
+    "question": "What was the United States' position as a military power following the end of hostilities?",
+    "expected_source": "WW2.docx",
+    "expected_page": null,
+    "source_chunk": "he US Army was almost completely demobilised a few months after the end of hostilities, the United States remained the world’s leading military power. Its navy and air force were unrivalled, and until 1949 it was the only country with the capacity to produce nuclear weapons. It also confirmed its status as the world’s leading economic power, in terms of both the volume of trade and industrial and ",
+    "expected_answer": "The United States remained the world’s leading military power following the end of hostilities."
+  },
+  {
+    "type": "answerable",
+    "question": "What is Egypt's fiscal year-end date for national accounts data reporting?",
+    "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+    "expected_page": 2,
+    "source_chunk": "| Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)            |\n| TON            | East Asia & Pacific        | Upper middle income | The reporting period for national accounts data is designated as either calendar year basis (CY) or fiscal year basis (FY). For this country, it is fiscal year-based (fiscal year-end: June 30).",
+    "expected_answer": "June 30."
+  },
+  {
+    "type": "answerable",
+    "question": "When is the decision on Epidyolex reimbursement expected?",
+    "expected_source": "epilepsy.pdf",
+    "expected_page": 34,
+    "source_chunk": "<!-- image -->\n\nSTEPS\n\nProgramme\n\nfor parents of children with epilepsy\n\n## Future Directions\n\n## Medical Cannabis\n\nStudies have been ongoing internationally for some time into the use of various forms of medical cannabis, or CBD, in the treatment of epilepsy. Epidyolex is a CBD-based medication which, unlike other CBD-based products and cannabinoids, has had its effectiveness supported by clinica",
+    "expected_answer": "The decision on Epidyolex reimbursement is expected in early 2021."
+  },
+  {
+    "type": "answerable",
+    "question": "What is leverage?",
+    "expected_source": "stock_market.pdf",
+    "expected_page": 32,
+    "source_chunk": "## Jargons:\n\n## Leverage -\n\nLeverage is the means of gaining exposure to large amounts of security without having to pay the full value of your trade upfront. Instead, you put down a small deposit, known as a margin.\n\nThe key point is that when you close a leveraged position, your profit or loss is based on the full size of the trade. It is a kind of short-term loan provided by the broker to its c",
+    "expected_answer": "Leverage is the means of gaining exposure to large amounts of security without having to pay the full value of your trade upfront."
+  },
+  {
+    "type": "answerable",
+    "question": "What should countries consider when developing national statistics plans?",
+    "expected_source": "WP11_slides.pptx",
+    "expected_page": 12,
+    "source_chunk": "experts be established at an international level to further the development of a common approach to linking socioeconomic information to a location.\n    - In developing national statistics plans, countries be encouraged to consider the possibilities for linking statistical and spatial information, consistent with their development priorities\n    - As national statistics offices undertake informati",
+    "expected_answer": "countries should consider the possibilities for linking statistical and spatial information."
+  },
+  {
+    "type": "answerable",
+    "question": "What percentage of Hiroshima was completely demolished by the atomic bomb?",
+    "expected_source": "WW2.docx",
+    "expected_page": null,
+    "source_chunk": "atomic bomb completely demolished about 60 percent of the city of Hiroshima. For a radius of four miles virtually no buildings were left standing.... Thirty-seven thousand Japanese suffered severe injuries and thousands of others later developed agonizing and often fatal diseases from having been exposed to the deadly gamma rays released by the explosion (707).\n\nThis was the first time nuclear wea",
+    "expected_answer": "60 percent of Hiroshima was completely demolished by the atomic bomb."
+  },
+  {
+    "type": "answerable",
+    "question": "What fiscal year-end date is used for national accounts data reporting in years 1980 and after for Egypt?",
+    "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+    "expected_page": 2,
+    "source_chunk": "ca | Lower middle income | The reporting period for national accounts data is designated as either calendar year basis (CY) or fiscal year basis (FY). For this country, it is fiscal year-based (fiscal year-end: June 30) for the years 1980 and after. The data from 1973 to 1979 refer to the calendar year data. Also, an estimate (PA.NUS.ATLS) of the exchange rate covers the same period and thus diffe",
+    "expected_answer": "June 30"
+  },
+  {
+    "type": "answerable",
+    "question": "What cities have public hospitals with specialist neurological services for epilepsy?",
+    "expected_source": "epilepsy.pdf",
+    "expected_page": 4,
+    "source_chunk": "as an outpatient, with a neurologist or epileptologist. If there is no\n\n<!-- image -->\n\nneurology service locally you will be seen by another doctor. On discharge your doctor may refer you to a neurology service at a different hospital as an outpatient.\n\n## Specialist neurological services\n\nEpilepsy is a neurological condition and it is treated by consultant neurologists and consultant epileptolog",
+    "expected_answer": "Dublin, Cork, Galway, Sligo, Kerry, Letterkenny, Waterford, and Limerick."
+  },
+  {
+    "type": "answerable",
+    "question": "What was Kuwait's annual population growth rate in 2015?",
+    "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+    "expected_page": 1,
+    "expected_answer": "4.49910%"
+  },
+  {
+    "type": "answerable",
+    "question": "Which grew faster in 2015, Kuwait's population or Saudi Arabia's?",
+    "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+    "expected_page": 1,
+    "expected_answer": "Saudi Arabia(5.18685%)"
+  },
+  {
+    "type": "unanswerable",
+    "question": "Who won the 2018 FIFA World Cup?",
+    "expected_source": null
+  },
+  {
+    "type": "unanswerable",
+    "question": "What is the recipe for chocolate cake?",
+    "expected_source": null
+  },
+  {
+    "type": "unanswerable",
+    "question": "What is the boiling point of mercury?",
+    "expected_source": null
+  }
+]

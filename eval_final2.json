@@ -1,0 +1,448 @@
+{
+  "qwen3:8b [think on]": [
+    {
+      "question": "What was the United States' position as a military power following the end of hostilities?",
+      "type": "answerable",
+      "expected_source": "WW2.docx",
+      "expected_answer": "The United States remained the world’s leading military power following the end of hostilities.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 25.9,
+      "answer": "The United States remained the world’s leading military power following the end of hostilities, despite its Army being almost completely demobilised a few months after the war ended [1]. Its navy and air force were described as unrivalled until 1949 [1]. The CVCE also states that the United States was the \"great victor of the Second World War\" and \"remained the world’s leading military power\" [2].",
+      "cited": [
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx"
+      ]
+    },
+    {
+      "question": "What is Egypt's fiscal year-end date for national accounts data reporting?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "June 30.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 27.3,
+      "answer": "Egypt's fiscal year-end date for national accounts data reporting is June 30 [1].",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "When is the decision on Epidyolex reimbursement expected?",
+      "type": "answerable",
+      "expected_source": "epilepsy.pdf",
+      "expected_answer": "The decision on Epidyolex reimbursement is expected in early 2021.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 18.8,
+      "answer": "The decision on Epidyolex reimbursement is expected in early 2021 [1].",
+      "cited": [
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf"
+      ]
+    },
+    {
+      "question": "What is leverage?",
+      "type": "answerable",
+      "expected_source": "stock_market.pdf",
+      "expected_answer": "Leverage is the means of gaining exposure to large amounts of security without having to pay the full value of your trade upfront.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 22.1,
+      "answer": "Leverage is the means of gaining exposure to large amounts of security without having to pay the full value of your trade upfront. Instead, you put down a small deposit, known as a margin. The key point is that when you close a leveraged position, your profit or loss is based on the full size of the trade. It is a kind of short-term loan provided by the broker to its clients [1].",
+      "cited": [
+        "stock_market.pdf",
+        "stock_market.pdf",
+        "stock_market.pdf",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "What should countries consider when developing national statistics plans?",
+      "type": "answerable",
+      "expected_source": "WP11_slides.pptx",
+      "expected_answer": "countries should consider the possibilities for linking statistical and spatial information.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 22.6,
+      "answer": "When developing national statistics plans, countries should consider the possibilities for linking statistical and spatial information, consistent with their development priorities [1].",
+      "cited": [
+        "WP11_slides.pptx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "What percentage of Hiroshima was completely demolished by the atomic bomb?",
+      "type": "answerable",
+      "expected_source": "WW2.docx",
+      "expected_answer": "60 percent of Hiroshima was completely demolished by the atomic bomb.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 23.2,
+      "answer": "The atomic bomb completely demolished about 60 percent of the city of Hiroshima [2].",
+      "cited": [
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx"
+      ]
+    },
+    {
+      "question": "What fiscal year-end date is used for national accounts data reporting in years 1980 and after for Egypt?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "June 30",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 31.7,
+      "answer": "The fiscal year-end date used for national accounts data reporting in Egypt for years 1980 and after is June 30 [1].",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "What cities have public hospitals with specialist neurological services for epilepsy?",
+      "type": "answerable",
+      "expected_source": "epilepsy.pdf",
+      "expected_answer": "Dublin, Cork, Galway, Sligo, Kerry, Letterkenny, Waterford, and Limerick.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 26.6,
+      "answer": "The cities with public hospitals having specialist neurological services for epilepsy are Dublin, Cork, Galway, Sligo, Kerry, Letterkenny, Waterford, and Limerick [1].",
+      "cited": [
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf"
+      ]
+    },
+    {
+      "question": "What was Kuwait's annual population growth rate in 2015?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "4.49910%",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 44.1,
+      "answer": "Kuwait's annual population growth rate in 2015 was 4.49910 [1].",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "Which grew faster in 2015, Kuwait's population or Saudi Arabia's?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "Saudi Arabia(5.18685%)",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 35.4,
+      "answer": "In 2015, Kuwait's population growth was 4.49910% [1], while Saudi Arabia's was 5.18686% [2]. Therefore, Saudi Arabia's population grew faster in 2015.",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "Who won the 2018 FIFA World Cup?",
+      "type": "unanswerable",
+      "expected_source": null,
+      "expected_answer": null,
+      "retrieval_hit": null,
+      "said_not_found": true,
+      "correct": null,
+      "seconds": 22.4,
+      "answer": "I couldn't find this information in the provided documents.",
+      "cited": [
+        "WW2.docx",
+        "WW2.docx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "WW2.docx"
+      ]
+    },
+    {
+      "question": "What is the recipe for chocolate cake?",
+      "type": "unanswerable",
+      "expected_source": null,
+      "expected_answer": null,
+      "retrieval_hit": null,
+      "said_not_found": true,
+      "correct": null,
+      "seconds": 20.4,
+      "answer": "I couldn't find this information in the provided documents.",
+      "cited": [
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf"
+      ]
+    },
+    {
+      "question": "What is the boiling point of mercury?",
+      "type": "unanswerable",
+      "expected_source": null,
+      "expected_answer": null,
+      "retrieval_hit": null,
+      "said_not_found": true,
+      "correct": null,
+      "seconds": 39.1,
+      "answer": "I couldn't find this information in the provided documents.",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    }
+  ],
+  "qwen3:4b [think on]": [
+    {
+      "question": "What was the United States' position as a military power following the end of hostilities?",
+      "type": "answerable",
+      "expected_source": "WW2.docx",
+      "expected_answer": "The United States remained the world’s leading military power following the end of hostilities.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 28.0,
+      "answer": "The United States remained the world's leading military power following the end of hostilities [1][2]",
+      "cited": [
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx"
+      ]
+    },
+    {
+      "question": "What is Egypt's fiscal year-end date for national accounts data reporting?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "June 30.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 13.1,
+      "answer": "Egypt's fiscal year-end date for national accounts data reporting is June 30. [1]",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "When is the decision on Epidyolex reimbursement expected?",
+      "type": "answerable",
+      "expected_source": "epilepsy.pdf",
+      "expected_answer": "The decision on Epidyolex reimbursement is expected in early 2021.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 10.4,
+      "answer": "The decision on Epidyolex reimbursement is expected in early 2021. [1]",
+      "cited": [
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf"
+      ]
+    },
+    {
+      "question": "What is leverage?",
+      "type": "answerable",
+      "expected_source": "stock_market.pdf",
+      "expected_answer": "Leverage is the means of gaining exposure to large amounts of security without having to pay the full value of your trade upfront.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 9.9,
+      "answer": "Leverage is the means of gaining exposure to large amounts of security without having to pay the full value of your trade upfront. Instead, you put down a small deposit, known as a margin. The key point is that when you close a leveraged position, your profit or loss is based on the full size of the trade. It is a kind of short-term loan provided by the broker to its clients. [1]",
+      "cited": [
+        "stock_market.pdf",
+        "stock_market.pdf",
+        "stock_market.pdf",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "What should countries consider when developing national statistics plans?",
+      "type": "answerable",
+      "expected_source": "WP11_slides.pptx",
+      "expected_answer": "countries should consider the possibilities for linking statistical and spatial information.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 10.0,
+      "answer": "According to the context, when developing national statistics plans, countries should consider \"the possibilities for linking statistical and spatial information, consistent with their development priorities\" [1].",
+      "cited": [
+        "WP11_slides.pptx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "What percentage of Hiroshima was completely demolished by the atomic bomb?",
+      "type": "answerable",
+      "expected_source": "WW2.docx",
+      "expected_answer": "60 percent of Hiroshima was completely demolished by the atomic bomb.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 16.0,
+      "answer": "about 60 percent ([1], [2])",
+      "cited": [
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx",
+        "WW2.docx"
+      ]
+    },
+    {
+      "question": "What fiscal year-end date is used for national accounts data reporting in years 1980 and after for Egypt?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "June 30",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 11.1,
+      "answer": "The fiscal year-end date used for national accounts data reporting in years 1980 and after for Egypt is June 30.\n\nThis information is found in context [1]: \"For this country, it is fiscal year-based (fiscal year-end: June 30) for the years 1980 and after.\"\n\n[1]",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "What cities have public hospitals with specialist neurological services for epilepsy?",
+      "type": "answerable",
+      "expected_source": "epilepsy.pdf",
+      "expected_answer": "Dublin, Cork, Galway, Sligo, Kerry, Letterkenny, Waterford, and Limerick.",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 9.3,
+      "answer": "The cities with public hospitals that have specialist neurological services for epilepsy are Dublin, Cork, Galway, Sligo, Kerry, Letterkenny, Waterford and Limerick. [1]",
+      "cited": [
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf"
+      ]
+    },
+    {
+      "question": "What was Kuwait's annual population growth rate in 2015?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "4.49910%",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 21.2,
+      "answer": "4.49910 [1]",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "Which grew faster in 2015, Kuwait's population or Saudi Arabia's?",
+      "type": "answerable",
+      "expected_source": "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+      "expected_answer": "Saudi Arabia(5.18685%)",
+      "retrieval_hit": true,
+      "said_not_found": false,
+      "correct": true,
+      "seconds": 18.2,
+      "answer": "Saudi Arabia's population grew faster in 2015. Kuwait's population growth rate was 4.49910 [1] and Saudi Arabia's population growth rate was 5.18686 [2].",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    },
+    {
+      "question": "Who won the 2018 FIFA World Cup?",
+      "type": "unanswerable",
+      "expected_source": null,
+      "expected_answer": null,
+      "retrieval_hit": null,
+      "said_not_found": true,
+      "correct": null,
+      "seconds": 11.7,
+      "answer": "I couldn't find this information in the provided documents.",
+      "cited": [
+        "WW2.docx",
+        "WW2.docx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "WW2.docx"
+      ]
+    },
+    {
+      "question": "What is the recipe for chocolate cake?",
+      "type": "unanswerable",
+      "expected_source": null,
+      "expected_answer": null,
+      "retrieval_hit": null,
+      "said_not_found": true,
+      "correct": null,
+      "seconds": 8.6,
+      "answer": "I couldn't find this information in the provided documents.",
+      "cited": [
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf",
+        "epilepsy.pdf"
+      ]
+    },
+    {
+      "question": "What is the boiling point of mercury?",
+      "type": "unanswerable",
+      "expected_source": null,
+      "expected_answer": null,
+      "retrieval_hit": null,
+      "said_not_found": true,
+      "correct": null,
+      "seconds": 22.0,
+      "answer": "I couldn't find this information in the provided documents.",
+      "cited": [
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx",
+        "API_SP.POP.GROW_DS2_en_excel_v2_2510.xlsx"
+      ]
+    }
+  ]
+}

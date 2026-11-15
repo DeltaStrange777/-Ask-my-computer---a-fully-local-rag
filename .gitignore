@@ -1,0 +1,16 @@
+# local index and caches
+chroma_db/
+__pycache__/
+*.pyc
+# your own documents (private, never push)
+test_documents/
+~$*
+# editor / build junk
+.vscode/
+bin/
+obj/
+*.csproj
+# scratch eval outputs (keep eval_final2.json only)
+eval_results.json
+eval_final.json
+eval_xlsx*.json

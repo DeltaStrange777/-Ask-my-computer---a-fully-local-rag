@@ -1,0 +1,23 @@
+{
+  "folders": [
+    "test_documents"
+  ],
+  "chat_model": "qwen3:4b",
+  "embed_model": "bge-m3:latest",
+  "models": [
+    "qwen3:1.7b",
+    "llama3.2:latest",
+    "gemma3:4b",
+    "qwen3:4b",
+    "qwen3:8b"
+  ],
+  "top_k": 4,
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "offline_mode": true,
+  "active_folder": "c:\\users\\k.varghese\\desktop\\phase 7\\test_documents",
+  "folder_collections": {
+    "c:\\users\\k.varghese\\desktop\\phase 7\\test_documents": "documents"
+  },
+  "excluded_documents": {}
+}
